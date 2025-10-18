@@ -1,0 +1,1 @@
+# pierwszy_c0
